@@ -1,0 +1,89 @@
+🔹 Basic List/Array Questions
+
+Find the minimum and maximum element in an array.
+
+Find the second largest (or second smallest) element.
+
+Reverse an array in-place.
+
+Check if an array is sorted.
+
+Count the frequency of each element.
+
+Remove duplicates from an array.
+
+Find the sum of all elements.
+
+Find the average/mean/median of an array.
+
+Rotate an array by k steps (left/right).
+
+Merge two arrays into one (sorted/unsorted).
+
+🔹 Searching Problems
+
+Implement Linear Search.
+
+Implement Binary Search (on a sorted array).
+
+Find the first occurrence or last occurrence of an element.
+
+Count how many times a given number appears.
+
+🔹 Sorting Problems
+
+Implement Bubble Sort.
+
+Implement Selection Sort.
+
+Implement Insertion Sort.
+
+Implement Merge Sort.
+
+Implement Quick Sort.
+
+Sort an array of 0s, 1s, and 2s (Dutch National Flag problem).
+
+🔹 Intermediate Problems
+
+Find the missing number in an array of 1…n.
+
+Find the duplicate element(s) in an array.
+
+Find the intersection of two arrays.
+
+Find the union of two arrays.
+
+Find the pair of elements that add up to a target (Two Sum).
+
+Find the triplets with a given sum (Three Sum).
+
+Move all zeros to the end of the array.
+
+Find the longest increasing subsequence (LIS).
+
+Find the maximum subarray sum (Kadane’s Algorithm).
+
+Find the majority element (appears > n/2 times).
+
+🔹 Advanced/Popular Problems
+
+Find the maximum product subarray.
+
+Find the equilibrium index (where left sum = right sum).
+
+Find the leaders in an array (elements greater than all to their right).
+
+Find the stock buy and sell problem (maximize profit).
+
+Find the next greater element for each array element.
+
+Find the trapping rainwater problem.
+
+Find the minimum number of jumps to reach the end.
+
+Find the longest subarray with given sum K.
+
+Find the maximum sum circular subarray.
+
+Implement sliding window maximum.
